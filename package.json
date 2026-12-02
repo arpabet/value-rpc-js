@@ -1,10 +1,13 @@
 {
   "name": "value-rpc-js",
   "private": true,
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "TypeScript/JavaScript client stack for value-rpc: core protocol, Vue composables, Nuxt module",
   "type": "module",
-  "workspaces": ["packages/*", "examples/*"],
+  "workspaces": [
+    "packages/*",
+    "examples/*"
+  ],
   "scripts": {
     "build": "npm run build --workspaces --if-present",
     "test": "npm run test --workspaces --if-present",
