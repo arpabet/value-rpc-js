@@ -146,10 +146,13 @@ func main() {
 		return nil
 	})
 
+	// The count is read first: a value is added to the sum before it is
+	// counted, so a count that is complete comes with a sum that is.
 	srv.AddFunction("upload.stats", valuerpc.Any, valuerpc.Any, func(ctx context.Context, args value.Value) (value.Value, error) {
+		n := count.Load()
 		return value.ImmutableMapOf(map[string]value.Value{
 			"sum":   value.Long(sum.Load()),
-			"count": value.Long(count.Load()),
+			"count": value.Long(n),
 		}), nil
 	})
 

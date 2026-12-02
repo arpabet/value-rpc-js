@@ -5,7 +5,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and
 the packages follow [Semantic Versioning](https://semver.org/). All three
 packages share one version.
 
-## Unreleased
+## 0.5.0 — 2026-11-26
+
+A client that is refused, or cannot connect, says so and can try again.
 
 ### Fixed
 
@@ -31,6 +33,10 @@ packages share one version.
   `VRPC_CONFORMANCE_SERVER` holds the command that starts it. Against the
   server of value-rpc-java all 19 scenarios pass in both codecs, the four
   reverse ones among them.
+- The conformance server reads the count of what was uploaded before the
+  sum: it adds to the sum first, so a count that is complete comes with a sum
+  that is. Read the other way round, a busy machine could give the full count
+  with a sum a few values short.
 
 ## 0.4.0 — 2026-11-24
 
