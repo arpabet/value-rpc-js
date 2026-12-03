@@ -12,6 +12,11 @@ Design background: the Go repo's `WEB.md`.
 | [`@arpabet/vrpc-vue`](packages/vrpc-vue) | Vue 3 plugin + composables: `useVrpcCall`, `useVrpcStream`, `useVrpcConnection`. |
 | [`@arpabet/vrpc-nuxt`](packages/vrpc-nuxt) | Nuxt 3/4 module: client-only plugin, auto-imported composables, runtime config, dev proxy. |
 
+Bump
+```
+npm run bump -- 0.6.0 --dry-run
+```
+
 ## Quick start (plain TS / Vite)
 
 ```ts
@@ -148,8 +153,9 @@ conformance/server    Go harness the conformance tests run against
 
 ```sh
 npm install
-npm run build        # all packages
-npm test             # unit + conformance (spawns the Go server if `go` exists)
+npm run build              # all packages
+npm test                   # unit + conformance (spawns the Go server if `go` exists)
+npm run bump -- <version>  # one version on the root and the three packages, lockfile too
 ```
 
 ## Running the examples
